@@ -1,0 +1,9 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    background: pink;
+    padding: 20px;
+}
